@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "拾程 Extract — 活动网页变日历文件"
+  },
+  "extDesc": {
+    "message": "把任意活动网页抓到本地清单，导出为标准 .ics 日历文件。读取页面结构化数据，全部离线完成。无账号、不上传。"
+  },
+  "actionTitle": {
+    "message": "打开拾程 Extract"
+  },
+  "cmdOpen": {
+    "message": "打开拾程 Extract 侧边栏"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Extract Events — web pages to a calendar file"
+  },
+  "extDesc": {
+    "message": "Capture events from any page into a local list, then export them as a standard .ics calendar. Reads structured data, works offline, no account, no uploads."
+  },
+  "actionTitle": {
+    "message": "Open Extract Events"
+  },
+  "cmdOpen": {
+    "message": "Open the Extract Events side panel"
+  }
+}
